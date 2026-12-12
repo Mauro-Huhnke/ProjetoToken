@@ -60,7 +60,7 @@ async function criarTokenKryten() {
     mint: mint,
     name: 'Kryten',
     symbol: 'KRTN',
-    uri: 'https://githubusercontent.com',
+    uri: 'https://raw.githubusercontent.com/Mauro-Huhnke/ProjetoToken/refs/heads/main/metadata.json',
     additionalMetadata: [['projeto', 'Kryten Universal Token']],
   };
 
