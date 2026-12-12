@@ -18,7 +18,7 @@ async function atualizarParaNeodyx() {
   const payer = Keypair.fromSecretKey(secretKey);
 
   // Cole o Mint Address do seu token atual abaixo:
-  const mint = new PublicKey('7hQ7ruMbhGNBG8JQgfjPfjLU1Pq76VoK1mPbPWy2uYcr');
+  const mint = new PublicKey('DzqpXtL15otcTnszUD473WqWytwRFoW1BDVZBZn6tuen');
 
   const transaction = new Transaction().add(
     createUpdateFieldInstruction({
