@@ -1,0 +1,16 @@
+{
+  "name": "Kryten",
+  "symbol": "KRTN",
+  "description": "Kryten (KRTN) - Ativo digital universal na rede Solana.",
+  "image": "https://githubusercontent.com",
+  "attributes": [
+    {
+      "trait_type": "Categoria",
+      "value": "Moeda Universal"
+    },
+    {
+      "trait_type": "Padrão",
+      "value": "Token-2022"
+    }
+  ]
+}
